@@ -1,0 +1,93 @@
+== cameras: skipped, not due (weekly; last 2026-11-30T13:23:54Z) — previous files kept
+== transit: pftransit exit 0 (cities marked FAIL keep their previous files)
+pftransit build
+  [ok  ] bh: version 202612041323, 328 routes, 9870 stops, 892 patterns, 23821 profiles, 52519 trips, 243149 footpaths, 913 shapes, bundle 3135587 bytes, fares 30807 bytes, valid 2026-12-04…2026-12-31, 18.1 s
+         META  raw 484  stored 310
+         STRS  raw 384548  stored 114838
+         AGCY  raw 19  stored 19
+         ROUT  raw 6087  stored 3599
+         STOP  raw 159955  stored 108255
+         PATN  raw 201841  stored 124433
+         PROF  raw 2923528  stored 1315735
+         TRIP  raw 482445  stored 115285
+         TRID  raw 1078054  stored 161730
+         SERV  raw 155  stored 155
+         HOLI  raw 133  stored 133
+         FOOT  raw 1602987  stored 871107
+         SHAP  raw 424365  stored 319660
+         timings: read 16.6s, overlays 0.2s, validate 0.1s, compile 0.4s, write 0.6s, verify 0.1s
+         source bhtrans-gtfs: ok (feed_version 202612031908)
+         source metro-bh-handbuilt: ok (feed_version 2026-11-22)
+         · [warning] build: metro-bh-handbuilt: merged 2 routes, 45 stops, 12 trips (36 frequency rows)
+         · [warning] build: mode overrides: 31 routes
+         · [warning] build: holiday overlay applied: 2026-12-08 Imaculada Conceição → sunday; 2026-12-25 Natal → sunday; 2027-01-01 Confraternização Universal → sunday; 2027-02-08 Carnaval (segunda-feira) — ponto facultativo; quadro aproximado de sábado → saturday; 2027-02-09 Carnaval (terça-feira) — ponto facultativo; quadro de domingo → sunday; 2027-03-26 Sexta-feira da Paixão → sunday; 2027-04-21 Tiradentes / Data Magna de Minas Gerais → sunday; 2027-05-01 Dia do Trabalho → sunday; 2027-05-27 Corpus Christi → sunday
+         · [warning] build: route colours: 326 generated (families 012841,BED000,EFB12D)
+         · [warning] build: frequencies: 948 trips expanded
+         · [warning] build: shapes: 913 → 913 after dedup, 213179 → 108464 points (DP 5 m)
+         · [warning] build: dropped 62121 trips: inactive service
+  [ok  ] curitiba: version 202612041323, 214 routes, 6444 stops, 555 patterns, 4289 profiles, 15934 trips, 87467 footpaths, 460 shapes, bundle 744348 bytes, fares 27584 bytes, valid 2026-12-04…2026-12-31, 0.9 s
+         META  raw 447  stored 286
+         STRS  raw 344176  stored 93189
+         AGCY  raw 7  stored 7
+         ROUT  raw 3876  stored 2195
+         STOP  raw 102381  stored 75363
+         PATN  raw 51016  stored 33424
+         PROF  raw 254831  stored 122775
+         TRIP  raw 143230  stored 29497
+         TRID  raw 127474  stored 38759
+         SERV  raw 58  stored 58
+         HOLI  raw 31  stored 31
+         FOOT  raw 536848  stored 259024
+         SHAP  raw 101566  stored 89412
+         timings: read 0.5s, overlays 0.0s, validate 0.0s, compile 0.2s, write 0.1s, verify 0.0s
+         source urbs-gtfs: ok (feed_version 20261014)
+         · [warning] build: holiday overlay applied: 2026-12-19 Emancipação Política do Paraná → sunday; 2026-12-25 Natal → sunday
+         · [warning] build: route colours: 258 generated (families 108700,EFDC07,F98700,FF0000)
+         · [warning] build: shapes: 461 → 460 after dedup, 170019 → 25598 points (DP 5 m)
+  [ok  ] df: version 202612041323, 920 routes, 5932 stops, 1393 patterns, 3810 profiles, 43901 trips, 32848 footpaths, 1392 shapes, bundle 1526771 bytes, fares 16025 bytes, valid 2026-12-04…2027-01-03, 31.2 s
+         META  raw 452  stored 292
+         STRS  raw 180938  stored 53692
+         AGCY  raw 103  stored 103
+         ROUT  raw 17287  stored 9759
+         STOP  raw 85529  stored 51384
+         PATN  raw 390916  stored 151168
+         PROF  raw 719004  stored 387147
+         TRIP  raw 405666  stored 103205
+         TRID  raw 1311035  stored 142716
+         SERV  raw 8137  stored 1409
+         HOLI  raw 25  stored 25
+         FOOT  raw 200421  stored 94801
+         SHAP  raw 953478  stored 530742
+         timings: read 29.6s, overlays 0.8s, validate 0.0s, compile 0.4s, write 0.3s, verify 0.1s
+         source semob-wfs: ok (feed_version 20261204-derived)
+         · [warning] build: holiday overlay applied: 2026-12-25 Natal → sunday; 2027-01-01 Confraternização Universal → sunday
+         · [warning] build: route colours: 921 generated (families )
+         · [warning] build: shapes: 1393 → 1392 after dedup, 923068 → 243911 points (DP 5 m)
+         · [warning] build: dropped 24 trips: inactive service
+         · [warning] build: dropped 120 trips: unknown route
+         · [warning] build: df-stpc: class df.metro matches no route
+  [ok  ] recife: version 202612041324, 399 routes, 7231 stops, 1217 patterns, 8521 profiles, 88810 trips, 92623 footpaths, 1220 shapes, bundle 1930973 bytes, fares 10940 bytes, valid 2026-12-04…2027-11-30, 4.5 s
+         META  raw 452  stored 289
+         STRS  raw 107108  stored 35481
+         AGCY  raw 67  stored 67
+         ROUT  raw 7383  stored 4110
+         STOP  raw 102988  stored 68677
+         PATN  raw 196803  stored 85945
+         PROF  raw 770180  stored 419779
+         TRIP  raw 857376  stored 195254
+         TRID  raw 2937409  stored 602479
+         SERV  raw 28520  stored 2994
+         HOLI  raw 210  stored 210
+         FOOT  raw 554732  stored 254006
+         SHAP  raw 394413  stored 261354
+         timings: read 3.3s, overlays 0.1s, validate 0.0s, compile 0.4s, write 0.5s, verify 0.1s
+         source granderecife-gtfs: ok (feed_version v2026.11.30)
+         · [warning] build: holiday overlay applied: 2026-12-25 Natal → sunday; 2027-01-01 Confraternização Universal → sunday; 2027-02-08 Carnaval (segunda-feira) — ponto facultativo → saturday; 2027-02-09 Carnaval (terça-feira) → sunday; 2027-03-06 Data Magna do Estado de Pernambuco → sunday; 2027-03-12 Aniversário do Recife → sunday; 2027-03-26 Sexta-feira da Paixão → sunday; 2027-04-21 Tiradentes → sunday; 2027-05-01 Dia do Trabalho → sunday; 2027-06-24 São João → sunday; 2027-07-16 Nossa Senhora do Carmo (padroeira) → sunday; 2027-09-07 Independência do Brasil → sunday; 2027-10-12 Nossa Senhora Aparecida → sunday; 2027-11-02 Finados → sunday; 2027-11-15 Proclamação da República → sunday; 2027-11-20 Dia Nacional de Zumbi e da Consciência Negra → sunday
+         · [warning] build: holidays left to the feed's own calendar_dates: 2026-12-08 Nossa Senhora da Conceição
+         · [warning] build: route colours: 400 generated (families )
+         · [warning] build: shapes: 1419 → 1220 after dedup, 447716 → 100254 points (DP 5 m)
+         · [warning] build: dropped 1620 trips: inactive service
+         · [warning] build: dropped 112 trips: unknown route
+  [FAIL] rio: validationFailed(["[error] shrink: trips dropped from 104014 to 17361 (> 25 %)"]) — previous files kept
+  [FAIL] sp: validationFailed(["[error] shrink: trips dropped from 173419 to 2268 (> 25 %)"]) — previous files kept
+  index: 6 cities
